@@ -1,7 +1,7 @@
 // 每个部署目录单独版本化。新版本完整缓存后才替换旧版，不中断本局。
 const base = self.registration.scope;
 const prefix = `momo:${base}:`;
-const cacheName = prefix + 'A743F355D42875179463765D06A93C50640B72042DCEBEA20720794737D68CDA';
+const cacheName = prefix + '570BFB5B5A21F7847BA39FD7BE9E084E1FFA3C6956624BEE69720DCCDF04DA4F';
 const files = ["index.html","manifest.webmanifest","icon-180.png","icon-192.png","icon-512.png"].map(path => new URL(path, base).href);
 const home = new URL('index.html', base).href;
 self.addEventListener('install', event => {
